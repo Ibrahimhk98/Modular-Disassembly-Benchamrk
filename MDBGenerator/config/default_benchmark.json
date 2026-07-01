@@ -1,0 +1,29 @@
+{
+  "assembly_name": "Benchmark_001",
+  "width_mm": 160.0,
+  "length_mm": 120.0,
+  "height_mm": 70.0,
+  "grid_size_mm": 10.0,
+  "random_seed": 42,
+  "difficulty": "Medium",
+  "layout_mode": "Stacked",
+  "number_of_parts": 4,
+  "generate_metadata": true,
+  "generate_bom": true,
+  "generate_disassembly_graph": true,
+  "randomize_geometry": true,
+  "vision_challenges": {
+    "Hidden screws": true,
+    "Deep counterbores": true,
+    "Occlusions": true,
+    "Fake screws": false,
+    "Symmetric geometry": false,
+    "Texture variation": false,
+    "Color variation": true,
+    "Partial occlusions": false,
+    "Internal cavities": false,
+    "Cable routing": true,
+    "Self-occluding geometry": false,
+    "Small recessed screws": false
+  }
+}

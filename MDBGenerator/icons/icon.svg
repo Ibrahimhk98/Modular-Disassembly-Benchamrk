@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MDBG icon">
+  <defs>
+    <linearGradient id="body" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#39a0ed"/>
+      <stop offset="1" stop-color="#1f6f8b"/>
+    </linearGradient>
+    <linearGradient id="face" x1="18" y1="14" x2="46" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5c542"/>
+      <stop offset="1" stop-color="#ef7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#17212b"/>
+  <path d="M14 22 32 12l18 10v20L32 52 14 42Z" fill="url(#body)" stroke="#d8f3ff" stroke-width="2"/>
+  <path d="M32 12v20l18-10M32 32 14 22M32 32v20" fill="none" stroke="#d8f3ff" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="23" cy="28" r="4" fill="#17212b" stroke="#d8f3ff" stroke-width="2"/>
+  <circle cx="41" cy="28" r="4" fill="#17212b" stroke="#d8f3ff" stroke-width="2"/>
+  <path d="M23 42h18" stroke="url(#face)" stroke-width="5" stroke-linecap="round"/>
+</svg>

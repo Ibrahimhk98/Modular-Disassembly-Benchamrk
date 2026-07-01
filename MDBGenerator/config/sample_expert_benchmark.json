@@ -1,0 +1,39 @@
+{
+  "assembly_name": "Benchmark_Expert_Seed_2026",
+  "width_mm": 220.0,
+  "length_mm": 160.0,
+  "height_mm": 110.0,
+  "grid_size_mm": 8.0,
+  "random_seed": 2026,
+  "difficulty": "Expert",
+  "layout_mode": "Nested",
+  "number_of_parts": 6,
+  "generate_metadata": true,
+  "generate_bom": true,
+  "generate_disassembly_graph": true,
+  "randomize_geometry": true,
+  "randomization": {
+    "geometry": 0.55,
+    "fasteners": 0.45,
+    "features": 0.55,
+    "occlusion": 0.7,
+    "tolerances": 0.35,
+    "wear": 0.2,
+    "stripped_screws": 0.15,
+    "missing_screws": 0.05
+  },
+  "vision_challenges": {
+    "Hidden screws": true,
+    "Deep counterbores": true,
+    "Occlusions": true,
+    "Fake screws": true,
+    "Symmetric geometry": true,
+    "Texture variation": true,
+    "Color variation": true,
+    "Partial occlusions": true,
+    "Internal cavities": true,
+    "Cable routing": true,
+    "Self-occluding geometry": true,
+    "Small recessed screws": true
+  }
+}

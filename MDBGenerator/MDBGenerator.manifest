@@ -1,0 +1,9 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "author": "MDBG Research Team",
+  "description": "Parametric robotic disassembly benchmark assembly generator with metadata export.",
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "runOnStartup": false
+}
